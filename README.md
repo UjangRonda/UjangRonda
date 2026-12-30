@@ -43,7 +43,7 @@
     </td>
     <td align="center" width="50%">
       <a href="#">
-        <img src="https://imgur.com/a/UbiMoEn" alt="AiTurrets" width="100%" />
+        <img src="https://i.imgur.com/ISLdptu.png" alt="AiTurrets" width="100%" />
       </a>
       <br /><b>AiTurrets</b>
     </td>
