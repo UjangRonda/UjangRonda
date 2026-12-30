@@ -31,7 +31,7 @@
       <a href="#">
         <img src="https://i.imgur.com/0unFw3c.jpeg" alt="Game Kedua" width="100%" />
       </a>
-      <br /><b>Nama Game Kedua</b>
+      <br /><b>Fatale</b>
     </td>
   </tr>
   <tr>
@@ -43,7 +43,7 @@
     </td>
     <td align="center" width="50%">
       <a href="#">
-        <img src="https://i.imgur.com/GANTI_INI.png" alt="AiTurrets" width="100%" />
+        <img src="https://imgur.com/a/UbiMoEn" alt="AiTurrets" width="100%" />
       </a>
       <br /><b>AiTurrets</b>
     </td>
