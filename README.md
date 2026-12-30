@@ -21,37 +21,34 @@
 ### 📊 Game Projects
 <table align="center">
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <a href="https://ujangronda.itch.io/oceanopoly">
-        <img src="https://wsrv.nl/?url=i.imgur.com/qLK5POu.png&w=600&h=400&fit=cover" alt="Oceanopoly" width="100%" />
+        <img src="https://i.imgur.com/qLK5POu.png" alt="Oceanopoly" width="100%" />
       </a>
-      <br />
-      <b>Oceanopoly</b>
+      <br /><b>Oceanopoly</b>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <a href="#">
-        <img src="https://wsrv.nl/?url=i.imgur.com/0unFw3c.jpeg&w=600&h=400&fit=cover" alt="Game Kedua" width="100%" />
+        <img src="https://i.imgur.com/0unFw3c.jpeg" alt="Game Kedua" width="100%" />
       </a>
-      <br />
-      <b>Nama Game Kedua</b>
+      <br /><b>Nama Game Kedua</b>
     </td>
-    <td align="center" width="33%">
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://ujangronda.itch.io/gampang">
-        <img src="https://wsrv.nl/?url=i.imgur.com/2NVKDlf.png&w=600&h=400&fit=cover" alt="Gampang" width="100%" />
+        <img src="https://i.imgur.com/2NVKDlf.png" alt="Gampang" width="100%" />
       </a>
-      <br />
-      <b>Gampang</b>
+      <br /><b>Gampang</b>
     </td>
-        <td align="center" width="33%">
-      <a href="https://ujangronda.itch.io/gampang">
-        <img src="https://wsrv.nl/?url=i.imgur.com/2NVKDlf.png&w=600&h=400&fit=cover" alt="Gampang" width="100%" />
+    <td align="center" width="50%">
+      <a href="#">
+        <img src="https://i.imgur.com/GANTI_INI.png" alt="AiTurrets" width="100%" />
       </a>
-      <br />
-      <b>AiTurrets</b>
+      <br /><b>AiTurrets</b>
     </td>
   </tr>
 </table>
-
 
 
 ---
